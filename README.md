@@ -1,35 +1,51 @@
-# Hi 👋, I'm **Sagar Saini**  
+# Hi 👋, I'm **Sagar Saini**
 
-🌍 DevOps & Cloud Enthusiast | 🚀 Lifelong Learner | 💻 Problem Solver  
+🌍 DevOps & Cloud Enthusiast | 🚀 Lifelong Learner | 💻 Problem Solver
 
 ---
 
 ## 🧑‍💻 About Me
 - 🔭 Currently working as **Associate Software Engineer** (Professional Services – CS Team)  
 - 🌱 Learning & exploring: **Terraform, Kubernetes, Jenkins, Chef, Puppet**  
-- 🎯 Goal: To become a **DevOps Engineer** with strong expertise in automation & cloud  
+- 🎯 Goal: To become a **DevOps Engineer** with strong expertise in automation, cloud, and scalable systems  
 - ⚡ Fun fact: I enjoy trekking 🏔️ and exploring new challenges both in nature & tech  
 
 ---
 
 ## 🛠️ Tech Stack
+
 ### 🚀 DevOps & Cloud
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Chef](https://img.shields.io/badge/Chef-F09820?style=for-the-badge&logo=chef&logoColor=white)
-![Puppet](https://img.shields.io/badge/Puppet-FFAE1A?style=for-the-badge&logo=puppet&logoColor=black)
+- Terraform  
+- Docker  
+- Kubernetes  
+- Jenkins  
+- Chef  
+- Puppet  
 
 ### 💻 Programming & Scripting
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+- Python  
+- PHP  
+- JavaScript  
+- Bash  
+- YAML  
 
-### 🗄️ Tools & Others
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+### 🗄️ Databases & Tools
+- PostgreSQL (PGSQL)  
+- pgAdmin  
+- MySQL  
+- SQL  
+
+### 🖥️ Operating Systems
+- Linux  
+- Windows  
+
+### 📋 Project & CRM Tools
+- Jira  
+- Vtiger CRM  
+- Other CRM platforms  
+
+### ⚙️ Others
+- Git & GitHub  
 
 ---
 
@@ -40,17 +56,20 @@
 ---
 
 ## 📂 Featured Projects
-- 🔹 [Covid19-tracker](https://github.com/SAGAR97619/Covid19-tracker) — A React-based COVID-19 statistics app  
-- 🔹 [PORTSCANNER](https://github.com/SAGAR97619/PORTSCANNER) — Python-based network port scanner  
+
+- 🔹 [Bug Tracking System](https://github.com/SAGAR97619/bug_tracking_system) — A web app built with PHP & PostgreSQL. Features: user roles, bug management (open/in‑progress/closed), dashboard stats, comments, admin/user permissions.  
+- 🔹 [DMS](https://github.com/SAGAR97619/DMS) — Database Management & Query Execution System with dashboards & performance tracking.  
+- 🔹 [Covid19‑tracker](https://github.com/SAGAR97619/Covid19-tracker) — React‑based COVID‑19 statistics app  
+- 🔹 [PORTSCANNER](https://github.com/SAGAR97619/PORTSCANNER) — Python‑based network port scanner  
 - 🔹 [project_corona_tracker](https://github.com/SAGAR97619/project_corona_tracker) — Visualization app using Chart.js + Material UI  
 
-*(Explore my repositories for more 🔗)*  
+*(Aur bhi projects hain — explore karna mat bhool!)*
 
 ---
 
 ## 📫 Connect With Me
 📧 Email: **sagarsaini9761914791@gmail.com**  
-🔗 [LinkedIn](https://www.linkedin.com/in/sagarsaini9761/)  
+🔗 [LinkedIn](https://www.linkedin.com/in/sagarsaini9761/)
 
 ---
 
